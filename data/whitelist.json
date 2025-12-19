@@ -1,0 +1,104 @@
+{
+  "whitelist": [
+    {
+      "id": 1,
+      "world": "servertest",
+      "username": "admin",
+      "last_connection": "2025-12-17 05:26:56",
+      "role_id": 7,
+      "steam_id": "76561198065774641",
+      "display_name": null,
+      "role": {
+        "id": 7,
+        "name": "admin",
+        "description": "Have all capabilities.",
+        "color": {
+          "r": 1.0,
+          "g": 0.20000000298023224,
+          "b": 0.20000000298023224
+        },
+        "position": 7000
+      }
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "banned",
+      "description": "Can't login on server.",
+      "color": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5
+      },
+      "position": 1000
+    },
+    {
+      "id": 2,
+      "name": "user",
+      "description": "Have no capabilities.",
+      "color": {
+        "r": 0.8999999761581421,
+        "g": 0.8999999761581421,
+        "b": 0.8999999761581421
+      },
+      "position": 2000
+    },
+    {
+      "id": 3,
+      "name": "priority",
+      "description": "Have login priority",
+      "color": {
+        "r": 0.8999999761581421,
+        "g": 0.8999999761581421,
+        "b": 0.8999999761581421
+      },
+      "position": 3000
+    },
+    {
+      "id": 4,
+      "name": "observer",
+      "description": "Can use teleport, god mode, go inside safehouse. But he can't add xp, items and make another change.",
+      "color": {
+        "r": 0.0,
+        "g": 0.6000000238418579,
+        "b": 1.0
+      },
+      "position": 4000
+    },
+    {
+      "id": 5,
+      "name": "gm",
+      "description": "Can use teleport, god mode, add xp, items and make another change.",
+      "color": {
+        "r": 1.0,
+        "g": 0.6000000238418579,
+        "b": 0.0
+      },
+      "position": 5000
+    },
+    {
+      "id": 6,
+      "name": "moderator",
+      "description": "Can make all except edit roles, reload lua files, change server options.",
+      "color": {
+        "r": 0.20000000298023224,
+        "g": 1.0,
+        "b": 0.20000000298023224
+      },
+      "position": 6000
+    },
+    {
+      "id": 7,
+      "name": "admin",
+      "description": "Have all capabilities.",
+      "color": {
+        "r": 1.0,
+        "g": 0.20000000298023224,
+        "b": 0.20000000298023224
+      },
+      "position": 7000
+    }
+  ],
+  "timestamp": "2025-12-19T06:18:05.496594"
+}

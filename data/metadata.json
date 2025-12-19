@@ -1,0 +1,12 @@
+{
+  "last_updated": "2025-12-19T06:18:05.496848",
+  "version": "1.0.0",
+  "files": [
+    "server_status.json",
+    "player_stats.json",
+    "online_players.json",
+    "leaderboards.json",
+    "recent_activity.json",
+    "whitelist.json"
+  ]
+}

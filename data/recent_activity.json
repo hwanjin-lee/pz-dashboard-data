@@ -1,0 +1,1018 @@
+{
+  "user_events": [
+    {
+      "timestamp": "18-12-25 03:50:02.595",
+      "steam_id": "76561199317533255",
+      "username": "Boba",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 03:51:03.472",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 03:51:03.473",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 03:51:10.332",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 03:52:23.747",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "action": "fully connected",
+      "x": "10611",
+      "y": "9309",
+      "z": "1"
+    },
+    {
+      "timestamp": "18-12-25 03:56:07.534",
+      "steam_id": "76561199317533255",
+      "username": "Boba",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 03:57:03.574",
+      "steam_id": "76561199317533255",
+      "username": "Boba",
+      "action": "fully connected",
+      "x": "10872",
+      "y": "9489",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 05:44:15.038",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "action": "disconnected",
+      "x": "10114",
+      "y": "8241",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 05:44:30.307",
+      "steam_id": "76561199317533255",
+      "username": "Boba",
+      "action": "disconnected",
+      "x": "10114",
+      "y": "8242",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 07:41:36.276",
+      "steam_id": "76561199092197924",
+      "username": "NotMyFishyy",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 07:41:36.277",
+      "steam_id": "76561199092197924",
+      "username": "NotMyFishyy",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 07:58:50.442",
+      "steam_id": "76561199092197924",
+      "username": "NotMyFishyy",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 20:15:38.758",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 20:15:38.758",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 20:15:58.370",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 20:19:16.032",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "fully connected",
+      "x": "10643",
+      "y": "10414",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 21:25:20.615",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "disconnected",
+      "x": "5720",
+      "y": "11205",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 21:28:05.119",
+      "steam_id": "76561199092197924",
+      "username": "NotMyFishyy",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 21:28:05.120",
+      "steam_id": "76561199092197924",
+      "username": "NotMyFishyy",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 21:29:10.801",
+      "steam_id": "76561199092197924",
+      "username": "NotMyFishyy",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 21:52:50.178",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 21:52:50.179",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 21:52:58.792",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 21:53:08.711",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "fully connected",
+      "x": "10597",
+      "y": "10214",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 21:54:25.068",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "disconnected",
+      "x": "10608",
+      "y": "10231",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 23:16:19.563",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 23:16:19.563",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 23:16:27.358",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 23:21:51.345",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "fully connected",
+      "x": "10608",
+      "y": "10231",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 23:57:14.543",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "disconnected",
+      "x": "2581",
+      "y": "10921",
+      "z": "0"
+    },
+    {
+      "timestamp": "18-12-25 23:57:40.336",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 23:57:40.337",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "18-12-25 23:57:47.984",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "18-12-25 23:58:17.743",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "fully connected",
+      "x": "10608",
+      "y": "10231",
+      "z": "0"
+    },
+    {
+      "timestamp": "19-12-25 00:00:28.019",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "action": "disconnected",
+      "x": "10606",
+      "y": "10230",
+      "z": "0"
+    },
+    {
+      "timestamp": "19-12-25 02:24:31.806",
+      "steam_id": "76561198014472311",
+      "username": "SOBS",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "19-12-25 02:24:31.807",
+      "steam_id": "76561198014472311",
+      "username": "SOBS",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "19-12-25 02:24:51.853",
+      "steam_id": "76561198014472311",
+      "username": "SOBS",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "19-12-25 02:25:53.080",
+      "steam_id": "76561198014472311",
+      "username": "SOBS",
+      "action": "fully connected",
+      "x": "2624",
+      "y": "10921",
+      "z": "0"
+    },
+    {
+      "timestamp": "19-12-25 03:05:22.711",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "19-12-25 03:05:22.711",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "19-12-25 03:05:52.874",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "19-12-25 03:07:08.780",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "fully connected",
+      "x": "10640",
+      "y": "10402",
+      "z": "0"
+    },
+    {
+      "timestamp": "19-12-25 04:06:03.934",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "disconnected",
+      "x": "10113",
+      "y": "8225",
+      "z": "0"
+    },
+    {
+      "timestamp": "19-12-25 04:40:33.324",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "19-12-25 04:40:33.324",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "allowed to join"
+    },
+    {
+      "timestamp": "19-12-25 04:40:49.073",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "attempting to join"
+    },
+    {
+      "timestamp": "19-12-25 04:41:27.487",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "fully connected",
+      "x": "10113",
+      "y": "8225",
+      "z": "0"
+    },
+    {
+      "timestamp": "19-12-25 05:01:15.735",
+      "steam_id": "76561198014472311",
+      "username": "SOBS",
+      "action": "disconnected",
+      "x": "10083",
+      "y": "8255",
+      "z": "1"
+    },
+    {
+      "timestamp": "19-12-25 05:01:52.977",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "action": "disconnected",
+      "x": "10099",
+      "y": "8258",
+      "z": "0"
+    }
+  ],
+  "perk_events": [
+    {
+      "timestamp": "18-12-25 00:30:21.783",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "11909",
+      "y": "6898",
+      "z": "0",
+      "hours_survived": 113,
+      "event_type": "level_up",
+      "skill": "Axe",
+      "level": "1"
+    },
+    {
+      "timestamp": "18-12-25 00:30:38.216",
+      "steam_id": "76561199251232344",
+      "username": "Kessel",
+      "x": "10604",
+      "y": "10019",
+      "z": "0",
+      "hours_survived": 9,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 00:36:14.386",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "x": "10871",
+      "y": "10078",
+      "z": "1",
+      "hours_survived": 7,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 00:38:53.068",
+      "steam_id": "76561199251232344",
+      "username": "Kessel",
+      "x": "10711",
+      "y": "9814",
+      "z": "0",
+      "hours_survived": 13,
+      "event_type": "level_up",
+      "skill": "Blunt",
+      "level": "3"
+    },
+    {
+      "timestamp": "18-12-25 00:39:11.964",
+      "steam_id": "76561199251232344",
+      "username": "Kessel",
+      "x": "10709",
+      "y": "9818",
+      "z": "0",
+      "hours_survived": 13,
+      "event_type": "level_up",
+      "skill": "Maintenance",
+      "level": "2"
+    },
+    {
+      "timestamp": "18-12-25 00:42:45.814",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "x": "10821",
+      "y": "10201",
+      "z": "0",
+      "hours_survived": 10,
+      "event_type": "level_up",
+      "skill": "Blunt",
+      "level": "3"
+    },
+    {
+      "timestamp": "18-12-25 01:06:39.984",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10641",
+      "y": "10408",
+      "z": "0",
+      "hours_survived": 127,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 01:16:15.431",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10668",
+      "y": "10450",
+      "z": "0",
+      "hours_survived": 131,
+      "event_type": "level_up",
+      "skill": "Axe",
+      "level": "2"
+    },
+    {
+      "timestamp": "18-12-25 01:22:11.728",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10622",
+      "y": "10438",
+      "z": "0",
+      "hours_survived": 133,
+      "event_type": "died"
+    },
+    {
+      "timestamp": "18-12-25 01:24:37.287",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10976",
+      "y": "9785",
+      "z": "0",
+      "hours_survived": 0,
+      "event_type": "created"
+    },
+    {
+      "timestamp": "18-12-25 03:52:24.312",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "x": "10611",
+      "y": "9309",
+      "z": "1",
+      "hours_survived": 9,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 03:57:04.300",
+      "steam_id": "76561199317533255",
+      "username": "Boba",
+      "x": "10872",
+      "y": "9489",
+      "z": "0",
+      "hours_survived": 0,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 04:05:20.499",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "x": "10702",
+      "y": "9421",
+      "z": "0",
+      "hours_survived": 14,
+      "event_type": "level_up",
+      "skill": "Blunt",
+      "level": "2"
+    },
+    {
+      "timestamp": "18-12-25 04:24:13.026",
+      "steam_id": "76561199317533255",
+      "username": "Boba",
+      "x": "10624",
+      "y": "9761",
+      "z": "0",
+      "hours_survived": 10,
+      "event_type": "level_up",
+      "skill": "Blunt",
+      "level": "1"
+    },
+    {
+      "timestamp": "18-12-25 05:12:02.625",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "x": "12490",
+      "y": "8876",
+      "z": "0",
+      "hours_survived": 41,
+      "event_type": "level_up",
+      "skill": "Axe",
+      "level": "1"
+    },
+    {
+      "timestamp": "18-12-25 05:20:29.621",
+      "steam_id": "76561198065774641",
+      "username": "BetoJin",
+      "x": "12490",
+      "y": "8874",
+      "z": "0",
+      "hours_survived": 44,
+      "event_type": "level_up",
+      "skill": "Maintenance",
+      "level": "2"
+    },
+    {
+      "timestamp": "18-12-25 05:39:56.659",
+      "steam_id": "76561199317533255",
+      "username": "Boba",
+      "x": "10084",
+      "y": "8259",
+      "z": "0",
+      "hours_survived": 41,
+      "event_type": "level_up",
+      "skill": "Maintenance",
+      "level": "1"
+    },
+    {
+      "timestamp": "18-12-25 20:19:22.754",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10643",
+      "y": "10414",
+      "z": "0",
+      "hours_survived": 4,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 20:36:16.346",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "8091",
+      "y": "11346",
+      "z": "0",
+      "hours_survived": 11,
+      "event_type": "level_up",
+      "skill": "Axe",
+      "level": "1"
+    },
+    {
+      "timestamp": "18-12-25 21:02:30.015",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "8141",
+      "y": "11253",
+      "z": "0",
+      "hours_survived": 21,
+      "event_type": "level_up",
+      "skill": "Axe",
+      "level": "2"
+    },
+    {
+      "timestamp": "18-12-25 21:53:09.060",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10597",
+      "y": "10214",
+      "z": "0",
+      "hours_survived": 5,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 23:21:54.944",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10608",
+      "y": "10231",
+      "z": "0",
+      "hours_survived": 6,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 23:25:56.544",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10605",
+      "y": "10539",
+      "z": "0",
+      "hours_survived": 7,
+      "event_type": "level_up",
+      "skill": "Axe",
+      "level": "1"
+    },
+    {
+      "timestamp": "18-12-25 23:48:23.602",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "2576",
+      "y": "10928",
+      "z": "0",
+      "hours_survived": 16,
+      "event_type": "level_up",
+      "skill": "Axe",
+      "level": "2"
+    },
+    {
+      "timestamp": "18-12-25 23:58:17.976",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10608",
+      "y": "10231",
+      "z": "0",
+      "hours_survived": 6,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "18-12-25 23:58:17.976",
+      "steam_id": "76561198044597580",
+      "username": "Captain",
+      "x": "10608",
+      "y": "10231",
+      "z": "0",
+      "hours_survived": 53,
+      "event_type": "login",
+      "skills": {
+        "Cooking": 0,
+        "Fitness": 7,
+        "Strength": 5,
+        "Blunt": 0,
+        "Axe": 0,
+        "Lightfoot": 2,
+        "Nimble": 2,
+        "Sprinting": 0,
+        "Sneak": 2,
+        "Woodwork": 0,
+        "Aiming": 0,
+        "Reloading": 0,
+        "Farming": 0,
+        "Fishing": 0,
+        "Trapping": 0,
+        "PlantScavenging": 0,
+        "Doctor": 0,
+        "Electricity": 0,
+        "Blacksmith": 0,
+        "MetalWelding": 0,
+        "Mechanics": 1
+      }
+    },
+    {
+      "timestamp": "19-12-25 02:36:48.022",
+      "steam_id": "76561198014472311",
+      "username": "SOBS",
+      "x": "2650",
+      "y": "10908",
+      "z": "0",
+      "hours_survived": 57,
+      "event_type": "level_up",
+      "skill": "Blunt",
+      "level": "2"
+    },
+    {
+      "timestamp": "19-12-25 03:07:17.304",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "x": "10640",
+      "y": "10402",
+      "z": "0",
+      "hours_survived": 32,
+      "event_type": "login"
+    },
+    {
+      "timestamp": "19-12-25 03:12:19.591",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "x": "10644",
+      "y": "10414",
+      "z": "0",
+      "hours_survived": 33,
+      "event_type": "level_up",
+      "skill": "Maintenance",
+      "level": "2"
+    },
+    {
+      "timestamp": "19-12-25 04:41:28.687",
+      "steam_id": "76561199163725035",
+      "username": "Molotov Kid",
+      "x": "10113",
+      "y": "8225",
+      "z": "0",
+      "hours_survived": 55,
+      "event_type": "login"
+    }
+  ],
+  "chat_messages": [
+    {
+      "timestamp": "19-12-25 03:33:53.984",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "almost there"
+    },
+    {
+      "timestamp": "19-12-25 03:33:53.984",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "almost there"
+    },
+    {
+      "timestamp": "19-12-25 03:42:52.806",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "im getting there in a bit, still grabbing stuff"
+    },
+    {
+      "timestamp": "19-12-25 03:42:52.806",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "im getting there in a bit, still grabbing stuff"
+    },
+    {
+      "timestamp": "19-12-25 03:43:13.456",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "sounds good we need all we can get"
+    },
+    {
+      "timestamp": "19-12-25 03:43:13.456",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "sounds good we need all we can get"
+    },
+    {
+      "timestamp": "19-12-25 03:43:22.920",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "yeah, lots of guns but not the right ammo"
+    },
+    {
+      "timestamp": "19-12-25 03:43:22.921",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "yeah, lots of guns but not the right ammo"
+    },
+    {
+      "timestamp": "19-12-25 03:43:26.062",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "still good"
+    },
+    {
+      "timestamp": "19-12-25 03:43:26.062",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "still good"
+    },
+    {
+      "timestamp": "19-12-25 03:43:28.546",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "ig ot ammo"
+    },
+    {
+      "timestamp": "19-12-25 03:43:28.546",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "ig ot ammo"
+    },
+    {
+      "timestamp": "19-12-25 03:43:38.732",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "45 and 38?"
+    },
+    {
+      "timestamp": "19-12-25 03:43:38.732",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "45 and 38?"
+    },
+    {
+      "timestamp": "19-12-25 03:43:42.545",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "yes"
+    },
+    {
+      "timestamp": "19-12-25 03:43:42.545",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "yes"
+    },
+    {
+      "timestamp": "19-12-25 03:43:43.618",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "ill i got is 9mm"
+    },
+    {
+      "timestamp": "19-12-25 03:43:43.618",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "ill i got is 9mm"
+    },
+    {
+      "timestamp": "19-12-25 03:44:00.523",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "i grabbed us much ammo as possible but not many guns"
+    },
+    {
+      "timestamp": "19-12-25 03:44:00.523",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "i grabbed us much ammo as possible but not many guns"
+    },
+    {
+      "timestamp": "19-12-25 03:44:50.315",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "almost 60 kilos of stuff in my car, just hope i make it safe"
+    },
+    {
+      "timestamp": "19-12-25 03:44:50.315",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "almost 60 kilos of stuff in my car, just hope i make it safe"
+    },
+    {
+      "timestamp": "19-12-25 03:45:16.956",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "be careful roads a conjeseting near dixie and other places"
+    },
+    {
+      "timestamp": "19-12-25 03:45:16.956",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "be careful roads a conjeseting near dixie and other places"
+    },
+    {
+      "timestamp": "19-12-25 03:49:58.139",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "just gonna get on 31 west and on riverside rd"
+    },
+    {
+      "timestamp": "19-12-25 03:49:58.140",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "just gonna get on 31 west and on riverside rd"
+    },
+    {
+      "timestamp": "19-12-25 03:50:03.882",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "then ill be there"
+    },
+    {
+      "timestamp": "19-12-25 03:50:03.882",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "then ill be there"
+    },
+    {
+      "timestamp": "19-12-25 03:50:17.312",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "k"
+    },
+    {
+      "timestamp": "19-12-25 03:50:17.312",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "k"
+    },
+    {
+      "timestamp": "19-12-25 03:50:20.485",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "i did forget i chose sunday driver"
+    },
+    {
+      "timestamp": "19-12-25 03:50:20.485",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "i did forget i chose sunday driver"
+    },
+    {
+      "timestamp": "19-12-25 03:50:40.445",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "woah"
+    },
+    {
+      "timestamp": "19-12-25 03:50:40.445",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "woah"
+    },
+    {
+      "timestamp": "19-12-25 03:50:48.266",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "howd i go over 40 mph"
+    },
+    {
+      "timestamp": "19-12-25 03:50:48.266",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "howd i go over 40 mph"
+    },
+    {
+      "timestamp": "19-12-25 03:50:53.316",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "the hell"
+    },
+    {
+      "timestamp": "19-12-25 03:50:53.316",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "the hell"
+    },
+    {
+      "timestamp": "19-12-25 03:51:07.992",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "my errors go up when i do as well"
+    },
+    {
+      "timestamp": "19-12-25 03:51:07.992",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "my errors go up when i do as well"
+    },
+    {
+      "timestamp": "19-12-25 03:51:12.410",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "they drive fast on sundays"
+    },
+    {
+      "timestamp": "19-12-25 03:51:12.410",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "they drive fast on sundays"
+    },
+    {
+      "timestamp": "19-12-25 03:51:31.784",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "is that how it works now"
+    },
+    {
+      "timestamp": "19-12-25 03:51:31.785",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "is that how it works now"
+    },
+    {
+      "timestamp": "19-12-25 04:42:51.639",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "sorry, wifi went out for a bit"
+    },
+    {
+      "timestamp": "19-12-25 04:42:51.639",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "sorry, wifi went out for a bit"
+    },
+    {
+      "timestamp": "19-12-25 04:42:55.743",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "im here with all the stuff"
+    },
+    {
+      "timestamp": "19-12-25 04:42:55.743",
+      "chat_type": "General",
+      "author": "Molotov Kid",
+      "text": "im here with all the stuff"
+    },
+    {
+      "timestamp": "19-12-25 04:43:02.600",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "awosome"
+    },
+    {
+      "timestamp": "19-12-25 04:43:02.600",
+      "chat_type": "General",
+      "author": "SOBS",
+      "text": "awosome"
+    }
+  ],
+  "timestamp": "2025-12-19T06:18:05.495463"
+}
